@@ -28,6 +28,6 @@
     ## Docker Compose:
 
     Introductie tot Docker Compose en hoe het wordt gebruikt om meerdere Docker-containers te beheren.
-    Voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een omgeving met meerdere services. Je mag hiervoor het docker-compose.yml   bestand gebruiken van het voorbeeldproject.
+    Voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een omgeving met meerdere services. Je mag hiervoor het docker-compose.yml     bestand gebruiken van het voorbeeldproject.
 
-Gebruik de correcte formattering voor alle onderdelen: Codeblokken, lijsten, links, screenshots.
+    Gebruik de correcte formattering voor alle onderdelen: Codeblokken, lijsten, links, screenshots.
