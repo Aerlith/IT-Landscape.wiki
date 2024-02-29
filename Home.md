@@ -6,7 +6,7 @@
     Korte uitleg over wat Docker is en waarom het wordt gebruikt.
     Belangrijkste concepten van Docker, zoals containers, images, Dockerfile en Docker Hub.
 
-    ## Installatie-instructies:
+    ## Installatie-instructies: ##
     Windows
     Linux
     macOS
