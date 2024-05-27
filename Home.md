@@ -6,3 +6,5 @@
   [CMS](https://github.com/Aerlith/IT-Landscape/wiki/CMS)
 
   [MongoDB](https://github.com/Aerlith/IT-Landscape/wiki/MongoDB)
+
+  [CI-CD pipeline](https://github.com/Aerlith/IT-Landscape/wiki/CI-CD-pipeline)
