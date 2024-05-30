@@ -1,4 +1,4 @@
-Links naar tutorials en gebruikte onderdelen
+Nuttige links
 
 [Docker tutorial](https://www.docker.com/101-tutorial/)
 
