@@ -24,4 +24,4 @@
 
  [4. CI-CD pipeline](https://github.com/Aerlith/IT-Landscape/wiki/4.-CI-CD-pipeline)
 
-* [4.1 CI CD installatie](https://github.com/Aerlith/IT-Landscape/wiki/4.1-CI-CD-installatie)
+* [4.1 CI-CD installatie](https://github.com/Aerlith/IT-Landscape/wiki/4.1-CI-CD-installatie)
