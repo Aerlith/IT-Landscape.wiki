@@ -19,8 +19,10 @@
 
 
   [3. MongoDB](https://github.com/Aerlith/IT-Landscape/wiki/3.-MongoDB)
+
 [3.1 MongoDB installatie](https://github.com/Aerlith/IT-Landscape/wiki/3.1-MongoDB-installatie)
 
 
   [4. CI-CD pipeline](https://github.com/Aerlith/IT-Landscape/wiki/4.-CI-CD-pipeline)
+
 [4.1 CI CD installatie](https://github.com/Aerlith/IT-Landscape/wiki/4.1-CI-CD-installatie)
